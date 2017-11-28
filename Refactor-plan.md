@@ -7,3 +7,8 @@
 (6.) Fix the twofold delegation to the CarList
 
 Hard to work parallell for this purpose, since it's not about code volume, more about small fixes. Possibly the solution to #4 can be done separately from the rest with smart constructors.
+
+Responsibility for files: 
+CarController handles listening and calls to action when something is heard
+CarView creates what you see on the screen, including the controller buttons, including the ->
+DrawPanel that has a single responsibility to paint out the cars by their current position and image
