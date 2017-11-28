@@ -4,6 +4,7 @@
 3. Move Listeners from CarView to CarController
 4. Remove CarController's dependency on the SubClasses of ACar
 5. Fix CarController's dependcency on the Interfaces, i.e. fix instanceOf with other solution (e.g. polymorphism)
+
 (6.) Fix the twofold delegation to the CarList
 
 Hard to work parallell for this purpose, since it's not about code volume, more about small fixes. Possibly the solution to #4 can be done separately from the rest with smart constructors.
